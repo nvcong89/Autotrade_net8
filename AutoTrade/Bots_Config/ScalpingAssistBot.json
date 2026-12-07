@@ -1,0 +1,23 @@
+{
+  "botName": "ScalpingAssistBot",
+  "symbol": "",
+  "platform": "entrade",
+  "isDemo": true,
+  "enableSound": true,
+
+  "mode": "fixed",
+
+  "takeProfitPoints": 1.0,
+
+  "trailingDistance": 5.0,
+  "trailingStep": 0.1,
+
+  "hybridTrigger": 5.0,
+
+  "monitorIntervalMs": 1000,
+
+  "enableHotkey": true,
+  "defaultVolume": 1,
+  "defaultOrderType": "LO"
+
+}

@@ -1,0 +1,28 @@
+{
+  "botName": "SniperCool21",
+  "symbol": "VN30F1M",
+  "Resolution": "1",
+  "platform": "entrade",
+  "volume": 1,
+  "maxOpenPositions": 1,
+  "orderType": "LO",
+  "isDemo": true,
+
+  "rsiPeriod": 8,
+  "rsi_Overbought": 80,
+  "rsi_Oversold": 20,
+
+  "macdFast": 12,
+  "macdSlow": 26,
+  "macdSignal": 9,
+
+  "adxPeriod": 8,
+  "adx_Long_Threshold": 30,
+  "adx_Short_Threshold": 50,
+
+  "minVolumeForShort": 5000,
+
+  "useStopLoss": false,
+  "stopLossPoints": 10
+
+}

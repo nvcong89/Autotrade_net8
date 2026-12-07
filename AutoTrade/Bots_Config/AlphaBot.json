@@ -1,0 +1,79 @@
+{
+  "BotName": "AlphaBot",
+  "Symbol": "",
+  "TimeFrame": "60",
+  "Platform": "entrade",
+  "tradingDirection": "both",
+  "reverseOrder": false,
+  "Volume": 1,
+  "MaxOpenPositions": 3,
+  "OrderType": "LO",
+  "IsDemo": true,
+  "enableSound": true,
+  "tradingFee": 0.46,
+
+  "TargetProfit": 3.0,
+  "StopLoss": 30.0,
+  "oppositeOrdertoTakeProfit": false,
+
+  "EnableDCA": true,
+  "DCAEntryDistance": 0.25,
+  "ConsoleLogInterval": 20,
+  "tickVelocityThreshold": 10,
+  "tickSideImbalance": 0.5,
+
+  "enableATRBasedStopLoss": true,
+  "atrPeriod": 14,
+  "atrStopLossMultiplier": 1.25,
+  "atrTakeProfitMultiplier": 0.8,
+  "minStopLoss": 20.0,
+  "maxStopLoss": 50.0,
+  "minTakeProfit": 1.0,
+  "maxTakeProfit": 100.0,
+
+  "enableAdaptiveParameters": true,
+  "volatilityLookback": 20,
+  "highVolatilityThreshold": 1.5,
+  "lowVolatilityThreshold": 0.7,
+  "highVolatilityAdjustment": 1.5,
+  "lowVolatilityAdjustment": 0.8,
+  "adaptImbalanceThreshold": true,
+  "adaptQualityThreshold": true,
+  "adaptiveUpdateIntervalSeconds": 60,
+
+  "enableTrailingStop": true,
+  "trailingStopActivation": 5.0,
+  "trailingStopDistance": 4.5,
+  "trailingStopStep": 0.1,
+
+  "minScoreToTrade": 60,
+  "ImbalanceThreshold": 0.1,
+  "MinQualityScore": 50,
+  "ForeignNetThreshold": 500,
+  "TradeCooldownSeconds": 180,
+  "AnalysisDepth": 5,
+  "MaxSpreadPercent": 0.3,
+
+  "positionCheckIntervalSeconds": 2,
+
+  "enableTimeFilter": true,
+  "tradingStartTime": "09:00",
+  "tradingEndTime": "15:30",
+  "closeBeforeEndMinutes": 1,
+  "excludedHours": [],
+  "excludedDays": [ "Saturday", "Sunday" ],
+
+  "enableCooldownAfterTP": true,
+  "cooldownAfterTPMinutes": 3,
+  "allowManagePositionDuringCooldown": true,
+
+  "enableReverseAfterTP": false,
+  "maxReverseCycles": 0,
+  "resetDirectionAfterMinutes": 2,
+
+  "enableVN30BasketBalance": true,
+  "vn30BalanceThreshold": 0.05,
+  "vn30UpdateIntervalSeconds": 5,
+  "vn30MinStocksRequired": 20
+
+}

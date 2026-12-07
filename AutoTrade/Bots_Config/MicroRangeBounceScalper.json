@@ -1,0 +1,50 @@
+{
+  "BotName": "MicroRangeBounceScalper",
+  "Symbol": "",
+  "Platform": "entrade",
+  "tradingDirection": "both",
+  "Volume": 1,
+  "MaxOpenPositions": 1,
+  "OrderType": "LO",
+  "IsDemo": true,
+  "enableSound": false,
+  "tradingFee": 0.46,
+
+  "TargetProfit": 0.5,
+  "StopLoss": 5.0,
+
+  "enableTrailingStop": false,
+  "trailingStopActivation": 5.0,
+  "trailingStopDistance": 4.5,
+  "trailingStopStep": 0.1,
+
+  "ImbalanceThreshold": 0.132,
+  "MinQualityScore": 50,
+  "ForeignNetThreshold": 500,
+  "MaxHoldTimeSeconds": 60,
+  "TradeCooldownSeconds": 5,
+  "AnalysisDepth": 5,
+  "MaxSpread": 0.1,
+  "MinOpenInterest": 20000,
+
+  "MinPriceVelocity": 0.5,
+  "MinVolumeVelocity": 10,
+  "MinSideMomentum": 0.3,
+  "VelocityLookback": 10,
+  "MomentumLookback": 20,
+  "RequireAcceleration": true,
+
+
+  "positionCheckIntervalSeconds": 2,
+
+  "enableTimeFilter": true,
+  "tradingStartTime": "09:00",
+  "tradingEndTime": "14:30",
+  "closeBeforeEndMinutes": 2,
+  "excludedHours": [],
+  "excludedDays": [ "Saturday", "Sunday" ],
+
+  "enableReverseAfterTP": false,
+  "maxReverseCycles": 0,
+  "resetDirectionAfterMinutes": 60
+}

@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+		<PackageReference Include="CsvHelper" Version="30.0.1" />
+		<PackageReference Include="ScottPlot" Version="5.1.57" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\AutoTrade\AutoTrade.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <None Update="AccountInfo.json" Condition="Exists('AccountInfo.json')">
+	    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	  </None>
+	  <None Update="AccountInfo.json.example" Condition="Exists('AccountInfo.json.example')">
+	    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	  </None>
+	</ItemGroup>
+
+</Project>

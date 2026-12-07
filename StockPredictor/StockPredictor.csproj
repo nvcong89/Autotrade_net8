@@ -1,0 +1,41 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- ML.NET -->
+    <PackageReference Include="Microsoft.ML" Version="3.0.1" />
+    <PackageReference Include="Microsoft.ML.FastTree" Version="3.0.1" />
+    <PackageReference Include="Microsoft.ML.LightGbm" Version="3.0.1" />
+    
+    <!-- Math & Statistics -->
+    <PackageReference Include="MathNet.Numerics" Version="5.0.0" />
+    
+    <!-- Data Processing -->
+    <PackageReference Include="CsvHelper" Version="30.0.1" />
+    
+    <!-- Charting -->
+    <PackageReference Include="ScottPlot" Version="5.0.21" />
+    
+    <!-- JSON -->
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    
+    <!-- Excel (optional) -->
+    <PackageReference Include="EPPlus" Version="7.0.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="AccountInfo1.json.example">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="AccountInfo.json" Condition="Exists('AccountInfo.json')">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

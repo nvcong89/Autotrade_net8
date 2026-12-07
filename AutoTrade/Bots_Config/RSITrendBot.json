@@ -1,0 +1,33 @@
+{
+  "botName": "RSITrendBot",
+  "symbol": "",
+  "TimeFrame": "3",
+  "platform": "entrade",
+  "volume": 1,
+  "maxOpenPositions": 1,
+  "orderType": "LO",
+  "isDemo": true,
+  "enableSound": true,
+
+  "rsiPeriod": 14,
+  "distributionLookback": 50,
+  "minSkewness": 0.3,
+  "minTrendPercentage": 40,
+  "rsiOverbought": 70,
+  "rsiOversold": 30,
+  "pullbackThreshold": 5,
+  "minRSIStdDev": 8,
+  "maxRSIStdDev": 20,
+
+  "targetProfit": 20,
+  "stopLoss": 10,
+  "maxHoldTimeSeconds": 600,
+  "tradeCooldownSeconds": 30,
+
+  "enableTimeFilter": true,
+  "tradingStartTime": "09:15",
+  "tradingEndTime": "14:20",
+  "closeBeforeEndMinutes": 1,
+  "excludedHours": [],
+  "excludedDays": [ "Saturday", "Sunday" ]
+}

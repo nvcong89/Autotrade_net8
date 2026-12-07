@@ -1,0 +1,34 @@
+{
+  "botName": "Omega3m",
+  "symbol": "",
+  "TimeFrame": "3",
+  "platform": "entrade",
+  "volume": 1,
+  "maxOpenPositions": 1,
+  "orderType": "LO",
+  "isDemo": true,
+  "enableSound": true,
+
+  "factor": 4,
+  "atrPeriod": 35,
+  "temaPeriod": 60,
+  "adxPeriod": 14,
+  "adxThreshold": 20,
+  "mfiPeriod": 28,
+  "mfi_Upper": 75,
+  "mfi_Lower": 25,
+
+  "useStopLoss": true,
+  "stopLossPoints": 10.0,
+  "useTakeProfit": true,
+  "takeProfitPoints": 3.0,
+
+  "enableTimeFilter": true,
+  "tradingStartTime": "09:15",
+  "tradingEndTime": "14:20",
+  "closeBeforeEndMinutes": 1,
+  "excludedHours": [],
+  "excludedDays": [ "Saturday", "Sunday" ]
+
+}
+

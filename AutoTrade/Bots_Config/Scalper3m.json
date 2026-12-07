@@ -1,0 +1,28 @@
+{
+  "symbol": "",
+  "platform": "entrade",
+  "volume": 1,
+  "maxOpenPositions": 1,
+  "orderType": "LO",
+  "isDemo": true,
+  "enableSound": true,
+
+  "Resolution": "3",
+  "emaFastPeriod": 5,
+  "emaSlowPeriod": 13,
+  "rsiPeriod": 7,
+  "rsiBullish": 50,
+  "stochKPeriod": 14,
+  "stochSignalPeriod": 3,
+  "stochSmoothPeriod": 3,
+  "takeProfit": 5,
+  "stopLoss": 50,
+  "barsToLoad": 30,
+
+  "enableTimeFilter": true,
+  "tradingStartTime": "09:15",
+  "tradingEndTime": "14:27",
+  "excludedHours": [],
+  "excludedDays": [ "Saturday", "Sunday" ],
+  "closeBeforeEndMinutes": 1
+}

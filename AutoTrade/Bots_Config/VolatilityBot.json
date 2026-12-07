@@ -1,0 +1,31 @@
+{
+  "BotName": "VolatilityBot",
+  "symbol": "",
+  "TimeFrame": "1",
+  "platform": "entrade",
+  "volume": 1,
+  "maxOpenPositions": 1,
+  "orderType": "LO",
+  "isDemo": false,
+  "enableSound": true,
+
+  "TrainingTimeFrame": "H1",
+  "volatilityThreshold": 20.0,
+  "rsiOversold": 30,
+  "rsiOverbought": 70,
+  "rsiNeutral": 50,
+  "targetProfitMultiplier": 0.6,
+  "stopLossMultiplier": 0.4,
+  "minConfidence": 60,
+  "supportResistanceTolerance": 0.5,
+  "predictionRefreshMinutes": 60,
+  "trainingBars": 200,
+  "rsiPeriod": 14,
+
+  "enableTimeFilter": true,
+  "tradingStartTime": "09:00",
+  "tradingEndTime": "14:28",
+  "excludedHours": [],
+  "excludedDays": [ "Saturday", "Sunday" ],
+  "closeBeforeEndMinutes": 1
+}

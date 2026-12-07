@@ -1,0 +1,31 @@
+{
+  "symbol": "VN30F2512",
+  "platformStr": "entrade",
+  "TimeFrame": "1",
+  "volume": 1,
+  "maxOpenPositions": 3,
+  "orderType": "LO",
+  "is_demo": true,
+
+  "mACDFast": 1,
+  "mACDSlow": 100,
+  "mACDSignal": 9,
+  "rSIPeriod": 14,
+  "aDXPeriod": 8,
+  "m_MACD": 20,
+  "n_MACD": 240,
+  "m_RSI": 3,
+  "n_RSI": 23,
+  "rSI_EMA_Fast": 3,
+  "rSI_EMA_Slow": 34,
+  "aDX_Buy_Threshold": 35,
+  "aDX_Sell_Threshold": 45,
+  "stopLossPoints": 10,
+
+  "enableTimeFilter": true,
+  "tradingStartTime": "09:15",
+  "tradingEndTime": "14:19",
+  "closeBeforeEndMinutes": 1,
+  "excludedHours": [],
+  "excludedDays": [ "Saturday", "Sunday" ]
+}

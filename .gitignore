@@ -1,0 +1,25 @@
+# Build & IDE artifacts
+**/bin/
+**/obj/
+**/.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.db
+
+# Sensitive credentials, tokens, and licenses
+**/AccountInfo.json
+**/AccountInfo*.json
+!**/AccountInfo*.json.example
+**/token_dnse.json
+**/license.key
+**/web_firebase.txt
+.env
+.env.*
+
+# Runtime outputs & logs
+**/TickData/
+**/Results/
+**/Logs/
+*.log

@@ -1,0 +1,36 @@
+{
+  "botName": "MomentumScalpingBot",
+  "symbol": "",
+  "platform": "entrade",
+  "tradingDirection": "both",
+  "volume": 1,
+  "maxOpenPositions": 1,
+  "orderType": "LO",
+  "isDemo": true,
+  "enableSound": true,
+  "tradingFee": 0.46,
+
+  "targetProfit": 1.0,
+  "stopLoss": 20,
+  "maxHoldTimeSeconds": 300,
+  "tradeCooldownSeconds": 2,
+
+  "imbalanceSpikeThreshold": 0.4,
+  "volumeSurgeMultiplier": 2.0,
+  "minPriceVelocity": 0.1,
+  "minUptickStreak": 4,
+  "minDowntickStreak": 4,
+  "tickStreakWindow": 5,
+  "bidAskPressureThreshold": 0.7,
+
+  "maxSpread": 0.15,
+  "minTicksPerWindow": 3,
+  "minQualityScore": 60,
+
+  "enableTimeFilter": true,
+  "tradingStartTime": "09:15",
+  "tradingEndTime": "14:20",
+  "excludedHours": [],
+  "excludedDays": [ "Saturday", "Sunday" ],
+  "closeBeforeEndMinutes": 5
+}

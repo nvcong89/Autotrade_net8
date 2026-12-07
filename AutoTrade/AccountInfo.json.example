@@ -1,0 +1,13 @@
+{
+  "UsernameEntrade": "your_entrade_username",
+  "PasswordEntrade": "your_entrade_password",
+  "EmailDNSE": "your_dnse_email@example.com",
+  "PasswordDNSE": "your_dnse_password",
+  "UsernameYandex": "your_yandex_email@yandex.com",
+  "AppPasswordYandex": "your_yandex_app_password",
+  "LoanPackageIdDNSE": 1306,
+  "InvestorIdDNSE": "your_investor_id",
+  "InvestorAccountIdDNSE": "your_account_id",
+  "InvestorIdEntrade": "your_investor_id",
+  "InvestorAccountIdEntrade": "your_account_id"
+}

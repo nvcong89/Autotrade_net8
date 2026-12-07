@@ -1,0 +1,58 @@
+{
+  "BotName": "QuantTradeBot",
+  "Symbol": "",
+  "Platform": "entrade",
+  "tradingDirection": "both",
+  "Volume": 1,
+  "MaxOpenPositions": 5,
+  "OrderType": "LO",
+  "IsDemo": true,
+  "enableSound": false,
+  "tradingFee": 0.46,
+
+  "TargetProfit": 5.0,
+  "StopLoss": 20.0,
+
+  "enableTrailingStop": true,
+  "trailingStopActivation": 10.0,
+  "trailingStopDistance": 9.0,
+  "trailingStopStep": 0.1,
+
+  "ImbalanceThreshold": 0.1,
+  "MinQualityScore": 50,
+  "ForeignNetThreshold": 500,
+  "MaxHoldTimeSeconds": 600000,
+  "TradeCooldownSeconds": 10,
+  "AnalysisDepth": 5,
+  "MaxSpreadPercent": 0.1,
+  "MinOpenInterest": 20000,
+
+
+
+  "positionCheckIntervalSeconds": 2,
+
+  "enableTimeFilter": true,
+  "tradingStartTime": "09:05",
+  "tradingEndTime": "14:30",
+  "closeBeforeEndMinutes": 1,
+  "excludedHours": [],
+  "excludedDays": [ "Saturday", "Sunday" ],
+
+  "enableReverseAfterTP": true,
+  "maxReverseCycles": 0,
+  "resetDirectionAfterMinutes": 5,
+
+
+  "_comment_velocity": "✅ NEW: Tick Velocity Settings",
+  "minPriceVelocity": 0.5,
+  "minVolumeVelocity": 10,
+  "minSideMomentum": 0.5,
+  "velocityLookback": 99,
+  "momentumLookback": 99,
+  "requireAcceleration": true,
+
+  "_comment_trend": "✅ NEW: Trend Analysis Settings",
+  "trendLookback": 99,
+  "requireTrendAlignment": true,
+  "minTrendStrength": 50
+}

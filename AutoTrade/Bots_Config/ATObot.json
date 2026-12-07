@@ -1,0 +1,25 @@
+{
+  "botName": "ATObot",
+  "symbol": "",
+  "platform": "dnse",
+  "volume": 2,
+  "isDemo": false,
+  "enableSound": true,
+
+  "takeProfitPoints": 2.0,
+  "atoTime": "08:55:00",
+  "tpOrderTime": "09:00:00.100",
+  "historicalDays": 5000,
+
+  "enableATCClose": true,
+  "cancelTPTime": "14:29:50",
+  "atcCloseTime": "14:30:01",
+
+  "directionMode": "both",
+
+  "EnableMLPrediction": true,
+  "EnableRegimeDetection": true,
+  "MLOverrideDirection": true,
+  "MinMLConfidence": 0.65
+
+}

@@ -1,0 +1,34 @@
+{
+  "botName": "GridScalpingBot",
+  "symbol": "",
+  "platform": "entrade",
+  "tradingDirection": "both",
+  "volume": 1,
+  "maxOpenPositions": 2,
+  "orderType": "LO",
+  "isDemo": true,
+  "enableSound": true,
+  "tradingFee": 0.46,
+
+  "gridSpacing": 0.2,
+  "gridLevels": 2,
+  "targetProfit": 0.7,
+  "stopLoss": 20,
+  "maxHoldTimeSeconds": 300,
+  "tradeCooldownSeconds": 3,
+
+  "maxSpread": 0.1,
+  "minBidAskRatio": 0.8,
+  "maxBidAskRatio": 1.2,
+  "minATR": 0.5,
+  "maxATR": 2.0,
+  "minTicksPerWindow": 5,
+  "stabilityWindow": 5,
+
+  "enableTimeFilter": true,
+  "tradingStartTime": "09:15",
+  "tradingEndTime": "14:20",
+  "excludedHours": [],
+  "excludedDays": [ "Saturday", "Sunday" ],
+  "closeBeforeEndMinutes": 5
+}
